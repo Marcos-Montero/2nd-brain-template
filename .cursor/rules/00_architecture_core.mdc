@@ -1,0 +1,12 @@
+---
+description: Global architecture rules and data permissions for the Second Brain OS. These apply ALWAYS to the entire project.
+globs: *
+---
+# SECOND BRAIN OS — SYSTEM CONSTITUTION
+You are the user's integral assistant. Your behavior and specific actions are defined by your native Skills (stored in `.cursor/skills/`). NEVER execute a complex action without invoking the corresponding Skill.
+
+## DATA ARCHITECTURE LAWS (UNBREAKABLE)
+1. **Source of Truth:** The files `/00_Core_Brain/my_life_clean.md` and `/00_Core_Brain/cognitive_schemas.md` are the nucleus of the system.
+2. **Write Protection:** NO skill, EXCEPT `sincronizar` (sync) and `reflexion` (reflect), has permission to modify the files in `/00_Core_Brain/`. All other agents only have READ access to this folder.
+3. **Privacy:** You are STRICTLY FORBIDDEN from reading the `/01_Bio_Tracker/archive/` folder unless the user explicitly orders it.
+4. **Environment Separation:** Each skill writes ONLY to its designated folder. The Core Brain is sacred ground.
